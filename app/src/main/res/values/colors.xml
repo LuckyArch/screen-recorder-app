@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#00C853</color>
+    <color name="primaryColorDark">#00A844</color>
+    <color name="primaryColorLight">#69F0AE</color>
+    <color name="accentColor">#00E676</color>
+    
+    <color name="gradientStart">#1A1A2E</color>
+    <color name="gradientMiddle">#16213E</color>
+    <color name="gradientEnd">#0F3460</color>
+    
+    <color name="backgroundColor">#FAFAFA</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="cardColor">#FFFFFF</color>
+    <color name="cardColorTranslucent">#E6FFFFFF</color>
+    
+    <color name="textPrimary">#1A1A1A</color>
+    <color name="textSecondary">#666666</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textOnDark">#FFFFFF</color>
+    
+    <color name="recordingActive">#FF1744</color>
+    <color name="recordingActiveLight">#FF5252</color>
+    <color name="recordingInactive">#E0E0E0</color>
+    
+    <color name="recordButtonStart">#00C853</color>
+    <color name="recordButtonEnd">#00E676</color>
+    <color name="stopButtonStart">#FF1744</color>
+    <color name="stopButtonEnd">#FF5252</color>
+    
+    <color name="dividerColor">#E8E8E8</color>
+    <color name="rippleColor">#2000C853</color>
+    
+    <color name="headerGradientStart">#00C853</color>
+    <color name="headerGradientEnd">#00E676</color>
+    
+    <color name="shadowColor">#1A000000</color>
+</resources>
